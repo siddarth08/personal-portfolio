@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddarth Jain | Web Developer</title>
+  <meta name="description" content="Siddarth Jain – Web Developer from Jaipur, Rajasthan. HTML, CSS and JavaScript." />
+  <meta name="theme-color" content="#050505" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__core">
+      <div class="loader__ring"></div>
+      <div class="loader__ring loader__ring--2"></div>
+      <span class="loader__initials" data-bind="initials">SJ</span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <p class="loader__text">Initializing experience<span class="dots"></span></p>
+  </div>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="mouse-light" id="mouseLight" aria-hidden="true"></div>
+
+  <!-- Background -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#home" class="nav__logo" aria-label="Go to top"><span data-bind="initials">SJ</span><i></i></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li id="navEducation"><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li class="nav__cta-mobile"><a href="#contact" class="btn btn--primary">Let's Talk</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--primary btn--sm nav__cta magnetic">Let's Talk</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+      <div class="light-trails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__hello"><span class="hero__hello-line"></span><span class="split-text" data-text="HELLO, I'M"></span></p>
+          <h1 class="hero__name" id="heroName" aria-label="Siddarth Jain"></h1>
+          <h2 class="hero__role"><span data-bind="role">Web Developer</span></h2>
+          <p class="hero__typing" aria-live="off"><span class="hero__typing-prefix">I build </span><span id="typed" class="typed"></span><span class="caret"></span></p>
+          <p class="hero__intro" data-bind="intro"></p>
+          <div class="hero__cta">
+            <a href="#skills" class="btn btn--primary magnetic">Explore My Portfolio <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#contact" class="btn btn--ghost magnetic">Let's Connect</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="scene" id="scene">
+            <div class="scene__inner" id="sceneInner">
+              <!-- holographic sphere -->
+              <div class="orb">
+                <div class="orb__core"></div>
+                <div class="orb__rig">
+                  <i style="--r:0deg"></i><i style="--r:30deg"></i><i style="--r:60deg"></i>
+                  <i style="--r:90deg"></i><i style="--r:120deg"></i><i style="--r:150deg"></i>
+                  <b style="--y:-62px;--s:.55"></b><b style="--y:-34px;--s:.85"></b><b style="--y:0px;--s:1"></b>
+                  <b style="--y:34px;--s:.85"></b><b style="--y:62px;--s:.55"></b>
+                </div>
+              </div>
+              <!-- glowing rings -->
+              <div class="ring ring--1"></div>
+              <div class="ring ring--2"></div>
+              <div class="ring ring--3"></div>
+              <!-- cube -->
+              <div class="cube cube--a">
+                <span class="f f1"></span><span class="f f2"></span><span class="f f3"></span>
+                <span class="f f4"></span><span class="f f5"></span><span class="f f6"></span>
+              </div>
+              <div class="cube cube--b">
+                <span class="f f1"></span><span class="f f2"></span><span class="f f3"></span>
+                <span class="f f4"></span><span class="f f5"></span><span class="f f6"></span>
+              </div>
+              <!-- floating shapes -->
+              <div class="shape shape--tri"></div>
+              <div class="shape shape--dia"></div>
+              <div class="shape shape--dot shape--dot1"></div>
+              <div class="shape shape--dot shape--dot2"></div>
+              <div class="code-chip chip--1">&lt;html&gt;</div>
+              <div class="code-chip chip--2">{ css }</div>
+              <div class="code-chip chip--3">js()</div>
+            </div> 
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-ind" aria-label="Scroll to About section">
+        <span class="scroll-ind__mouse"><i></i></span>
+        <span class="scroll-ind__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal" data-reveal="left">
+          <div class="avatar tilt" data-tilt="10">
+            <div class="avatar__ring"></div>
+            <div class="avatar__ring avatar__ring--2"></div>
+            <div class="avatar__frame">
+              <img id="profileImg" alt="Portrait of Siddarth Jain" hidden />
+              <div class="avatar__placeholder" id="profilePlaceholder"><span data-bind="initials">SJ</span></div>
+            </div>
+            <span class="float-badge fb1">&lt;/&gt;</span>
+            <span class="float-badge fb2">HTML</span>
+            <span class="float-badge fb3">CSS</span>
+            <span class="float-badge fb4">JS</span>
+          </div>
+        </div>
+
+        <div class="about__text">
+          <p class="eyebrow reveal">01 — Who I am</p>
+          <h2 class="section__title reveal">About <span class="grad">Me</span></h2>
+          <div id="aboutBody" class="about__body"></div>
+          <div class="about__meta reveal">
+            <div><small>Location</small><strong data-bind="location"></strong></div>
+            <div><small>Focus</small><strong data-bind="role"></strong></div>
+            <div><small>Status</small><strong>Learning &amp; building</strong></div>
+          </div>
+          <div class="about__actions reveal" id="aboutActions">
+            <a href="#contact" class="btn btn--primary magnetic">Get In Touch</a>
+            <a href="#" class="btn btn--ghost magnetic" id="resumeBtn" hidden download>Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">02 — Toolbox</p>
+          <h2 class="section__title">MY <span class="grad">TECH STACK</span></h2>
+          <p class="section__sub">Technologies and tools I use to turn ideas into digital experiences.</p>
+        </header>
+        <div id="skillsGrid" class="skills__groups"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">03 — Academics</p>
+          <h2 class="section__title">My <span class="grad">Education</span></h2>
+          <p class="section__sub">The foundation I'm building my career on.</p>
+        </header>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- LEARNING JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">04 — Growth</p>
+          <h2 class="section__title">My <span class="grad">Learning Journey</span></h2>
+          <p class="section__sub">Every line of code is a step forward — here's how I grow.</p>
+        </header>
+        <div class="journey__grid" id="journeyGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">05 — Contact</p>
+          <h2 class="section__title">LET'S CREATE <span class="grad">SOMETHING AMAZING</span> TOGETHER</h2>
+          <p class="section__sub">Have an idea, an opportunity, or just want to connect? I'd love to hear from you.</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal" data-reveal="left">
+            <ul class="info-list" id="infoList"></ul>
+            <div class="socials" id="socials"></div>
+          </div>
+
+          <form class="form glass reveal" data-reveal="right" id="contactForm" novalidate>
+            <div class="field">
+              <input type="text" id="name" name="name" placeholder=" " autocomplete="name" required />
+              <label for="name">Full Name</label>
+              <span class="field__line"></span>
+              <small class="field__error" id="nameError" role="alert"></small>
+            </div>
+            <div class="field">
+              <input type="email" id="email" name="email" placeholder=" " autocomplete="email" required />
+              <label for="email">Email Address</label>
+              <span class="field__line"></span>
+              <small class="field__error" id="emailError" role="alert"></small>
+            </div>
+            <div class="field">
+              <input type="text" id="subject" name="subject" placeholder=" " required />
+              <label for="subject">Subject</label>
+              <span class="field__line"></span>
+              <small class="field__error" id="subjectError" role="alert"></small>
+            </div>
+            <div class="field">
+              <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+              <label for="message">Message</label>
+              <span class="field__line"></span>
+              <small class="field__error" id="messageError" role="alert"></small>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block magnetic" id="submitBtn">
+              <span class="btn__label">Send Message</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="form__note">Note: this site has no server of its own. Sending opens your email app with the message pre-filled, unless a form service is configured (see README).</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo"><span data-bind="initials">SJ</span><i></i></a>
+        <h3 data-bind="name">Siddarth Jain</h3>
+        <p class="footer__role" data-bind="role"></p>
+        <p class="footer__tag" data-bind="tagline"></p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation" id="footerNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education" id="footerEducation">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="socials socials--footer" id="footerSocials"></div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> <span data-bind="name">Siddarth Jain</span>. All rights reserved.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
